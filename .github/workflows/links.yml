@@ -1,11 +1,13 @@
 name: Source links
 
-# Weekly check that every link in the source list still answers. Kept out of the
+# Checks that every link in the source list still answers. Kept out of the
 # pull-request checks because it depends on outside servers; a failed run here
 # means a source has moved and needs a new link or an archived copy.
+#
+# On demand since 2026-12-08 (it ran weekly before). Development has stopped,
+# and a weekly red run for a source that moved asked for attention nobody is
+# giving. Run it when the source list changes.
 on:
-  schedule:
-    - cron: "17 5 * * 1"
   workflow_dispatch:
 
 permissions:

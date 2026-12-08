@@ -1,7 +1,7 @@
 // Checks that every link in the source list still answers. Run with `npm run check:links`.
 //
 // Not part of the pull-request checks: it depends on two dozen outside servers, some of which
-// refuse automated requests. A scheduled workflow runs it weekly instead. A link counts as dead
+// refuse automated requests. The Source links workflow runs it on demand instead. A link counts as dead
 // only on a definite answer (404, 410, DNS failure); 401/403/429 and timeouts are reported as
 // "could not verify" and do not fail the run.
 import { readFile } from "node:fs/promises";
