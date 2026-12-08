@@ -45,7 +45,7 @@ export const stageBase = [
   { key: "dl78", cues: ["suspended"], named: 86, suspended: 144, legend: ["neutral", "named", "suspended"], sourceHref: leyChile(5731) },
   {
     key: "prats", cues: ["ring"], named: 86, suspended: 144, rings: [69], legend: ["neutral", "named", "suspended", "ring"],
-    sourceHref: "https://interactivos.museodelamemoria.cl/justicia/archivo/CS_2596-2009_Reemplazo.pdf",
+    sourceHref: "https://web.archive.org/web/2026/https://interactivos.museodelamemoria.cl/justicia/archivo/CS_2596-2009_Reemplazo.pdf",
   },
   {
     key: "letelier", cues: ["ring", "ring"], named: 86, suspended: 144, rings: [69, 267, 292], legend: ["neutral", "named", "suspended", "ring"],
@@ -98,7 +98,7 @@ export const sourceBase = [
   { lang: "es", href: leyChile(1197778) },
   { lang: "en", href: "https://en.mercopress.com/2011/08/19/pinochet-s-regime-official-victims-list-increased-by-9.800-to-40.018" },
   // Prats, Letelier and Operation Condor
-  { lang: "es", href: "https://interactivos.museodelamemoria.cl/justicia/archivo/CS_2596-2009_Reemplazo.pdf" },
+  { lang: "es", href: "https://web.archive.org/web/2026/https://interactivos.museodelamemoria.cl/justicia/archivo/CS_2596-2009_Reemplazo.pdf" },
   { lang: "es", href: "https://www.cancilleria.gob.ar/userfiles/ut/fallo_arancibia_clavel_2004_01.pdf" },
   { lang: "es", href: "https://www.memoriachilena.gob.cl/602/w3-article-79520.html" },
   { lang: "en", href: "https://static.case.law/f2d/636/html/0621-01.html" },

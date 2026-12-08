@@ -69,7 +69,7 @@ Spanish is the default; English lives at `/en`. **Every text change must be made
 - a step cites a link that is not in the source list;
 - the victim figures do not add up, or a figure was changed in one place only.
 
-`npm run check:links` checks that every source still answers. It runs weekly, not on pull requests, because outside servers are unreliable; run it yourself if you add links.
+`npm run check:links` checks that every source still answers. It does not run on pull requests, because outside servers are unreliable; run it yourself if you add links, or start the Source links workflow by hand.
 
 The checks cannot tell whether a quote is accurate. Reviewers will open your sources, so make that easy: give the page, paragraph or article number in the pull request.
 
