@@ -21,7 +21,7 @@ jobs:
     # Reusable pipeline shared across paullorb repos. Lint, audit, build, and
     # a replay of supabase/migrations/ onto a scratch Postgres — a no-op here,
     # there is no supabase directory. No secrets.
-    uses: paullorb/cicd/.github/workflows/app-ci.yml@e2ebcf62ea49a2645ed87ae89e417e42385ae368
+    uses: paullorb/cicd/.github/workflows/app-ci.yml@a90c7c9f00ef602382675d1c782e8172fcb745f1
 
   content:
     name: Content guardrails
